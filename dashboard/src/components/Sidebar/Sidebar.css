@@ -1,0 +1,12 @@
+.sidebar {
+  width: 270px;
+  background-color: #f2eae1;
+  padding: 35px 38px;
+}
+
+.logoContainer {
+  img {
+    border-left: 4px solid #f8d442;
+    width: 84.88px;
+  }
+}

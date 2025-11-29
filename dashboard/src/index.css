@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+/* width */
+.min-w-33 {
+  max-width: 33.33%;
+}
+.w-151 {
+  width: 151px !important;
+}
+.max-w-476 {
+  max-width: 476px !important;
+}
+/* font-size */
+.fs-12 {
+  font-size: 12px !important;
+}
+.fs-14 {
+  font-size: 14px !important;
+}
+.fs-17 {
+  font-size: 17px;
+}
+.fs-22 {
+  font-size: 22px !important;
+}
+.fs-40 {
+  font-size: 40px !important;
+}
+.fs-60 {
+  font-size: 60px !important;
+}
+/* color */
+.gray {
+  color: #8080808c !important;
+}
+.orange {
+  color: #feaf00;
+}
+/* .label-gray {
+  color: #6c6c6c;
+} */
+.gray-light {
+  color: #6c6c6c !important;
+}
+.placeholder-gray {
+  color: #cdcdcd;
+}
+.bg-orange {
+  background-color: #feaf00 !important ;
+}
+.bg-red {
+  background-color: #fe0000 !important;
+}
+.bg-gray {
+  background-color: #f8f8ff !important;
+}
+/* background */
+.bg-gradient-orang {
+  background: linear-gradient(
+    71.17deg,
+    #feaf00 19.35%,
+    #f8d442 90.12%
+  ) !important;
+}
+/* padding */
+.p-42 {
+  padding: 42px !important;
+}
+
+/* margin */
+.mt-43 {
+  margin-top: 43px !important;
+}
+
+.mb-20 {
+  margin-bottom: 20px !important;
+}
+
+.mb-50 {
+  margin-bottom: 50px !important;
+}
+.mb-54 {
+  margin-bottom: 54px !important;
+}
+.mb-64 {
+  margin-bottom: 64px !important;
+}
+.mb-76 {
+  margin-bottom: 76px !important;
+}
+
+.ml-auto {
+  margin-left: auto !important;
+}
+/* rounded */
+.rounded-20 {
+  border-radius: 20px !important;
+}
+/* gap */
+.g-40 {
+  gap: 40px;
+}
+.gap-31 {
+  gap: 31px;
+}
+.gap-34 {
+  gap: 34px !important;
+}
+.fit-content {
+  width: fit-content !important;
+}
+/* fw-semibold:600 */
+/* fs-2:32px */
+.bottom-33 {
+  bottom: 33px !important;
+}
+/* .cursor-pointer {
+  cursor: pointer;
+} */

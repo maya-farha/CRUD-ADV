@@ -1,0 +1,14 @@
+.fileLayout {
+  background-color: #f8f8ff;
+  border: 1px dashed #384eb74d;
+  height: 100%;
+
+  img {
+    height: 208px;
+  }
+}
+
+.btnSubmit {
+  padding: 11px 62px !important;
+  margin-top: 120px !important;
+}
